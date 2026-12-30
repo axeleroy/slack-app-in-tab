@@ -27,7 +27,7 @@
         "typescript": "6.0.3",
         "typescript-eslint": "8.77.0",
         "vitest": "5.1.2",
-        "web-ext": "10.8.0"
+        "web-ext": "10.10.0"
     },
     "dependencies": {
         "@actions/core": "^3.0.1",
