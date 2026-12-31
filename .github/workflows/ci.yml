@@ -27,3 +27,4 @@ jobs:
               run: mise run lint
             - name: Run ua-update
               run: mise run ua-update
+              if: false
