@@ -36,6 +36,5 @@
     },
     "lint-staged": {
         "**/*": "prettier --write --ignore-unknown"
-    },
-    "packageManager": "pnpm@12.23.0"
+    }
 }
